@@ -1,2 +1,3 @@
-# advanced-recipe-manager-ovxg
-Automated issue comment bot repository
+# Advanced Recipe Manager Ovxg
+
+Automated issue comment bot repository.
